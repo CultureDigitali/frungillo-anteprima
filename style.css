@@ -47,3 +47,29 @@
   :root:not(.js) .top nav a { min-height: 44px; border: 0; padding: 8px 0; }
   :root:not(.js) .menu { display: none; }
 }
+
+/* Each catalogue sheet pairs the text with a clearly labelled illustration. */
+.catalog-card {
+  --catalog-inset: clamp(14px,2.3vw,26px);
+  padding: var(--catalog-inset);
+  overflow: hidden;
+}
+.catalog-photo {
+  margin: calc(-1 * var(--catalog-inset)) calc(-1 * var(--catalog-inset)) 15px;
+  background: #222820;
+  border-bottom: 1px solid #536050;
+}
+.catalog-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  color: #f9f2df;
+}
+.catalog-photo figcaption {
+  padding: 6px var(--catalog-inset) 7px;
+  background: #222820;
+  color: #eee1bf;
+  font-size: .79rem;
+  line-height: 1.4;
+}
