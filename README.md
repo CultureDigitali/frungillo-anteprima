@@ -1,2 +1,3 @@
-# frungillo-anteprima
-Anteprima del sito La Frungillo.
+# La Frungillo
+
+Anteprima del sito. Le immagini sono illustrative.
